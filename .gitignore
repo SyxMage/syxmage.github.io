@@ -1,4 +1,5 @@
 _site
+_samples
 .sass-cache
 .jekyll-metadata
 Gemfile.lock

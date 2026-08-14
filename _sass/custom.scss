@@ -1,0 +1,55 @@
+html {
+    font-size: 18px;
+}
+
+// Body text
+.page__content p,
+.page__content li {
+  font-size: 1rem;      // 16px
+  line-height: 1.7;
+}
+
+// Headings
+h1 { font-size: 1.875rem;   }     // 30px
+h2 { font-size: 1.375rem;   }     // 22px
+h3 { font-size: 1.125rem;   }     // 18px
+h4 { font-size: 1rem;       }     // 16px
+h5 { font-size: 0.875rem;   }     // 14px
+h6 { font-size: 0.75rem;    }     // 12px
+
+// Site title in masthead
+.site-title {
+  font-size: 1.25rem;
+}
+
+// Navigation links
+.greedy-nav a {
+  font-size: 0.875rem;
+}
+
+// Sidebar author bio
+.author__bio {
+  font-size: 0.875rem;
+}
+
+// Meta info (date, read time, etc.)
+.page__meta {
+  font-size: 0.75rem;
+}
+
+// Font size
+code,
+pre,
+kbd,
+samp {
+    font-size: 1em;
+}
+
+// Table of contents
+.toc__menu a {
+  font-size: 0.8rem;
+}
+
+.nav__title a {
+  font-size: 0.6rem;
+}
